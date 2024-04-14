@@ -1,4 +1,4 @@
-## Security Regulation Presentation Takeaways: 
+## Security Regulations - Information Assurance
 
 [GDPR Security Regulation - Not so Technical Journal](https://github.com/NickJonesGitty/SEC-345/wiki/GDPR)
 
