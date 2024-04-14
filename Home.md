@@ -1,1 +1,3 @@
-Welcome to the SEC-345 wiki!
+## Security Regulation Presentation Takeaways: 
+
+[GDPR Security Regulation - Journal](https://github.com/NickJonesGitty/SEC-345/wiki/GDPR)
