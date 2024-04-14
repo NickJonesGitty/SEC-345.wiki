@@ -1,49 +1,89 @@
-History and Background:
-i. Enacted in 1999, GLBA aimed to modernize financial services regulations and enhance consumer privacy protections. It responded to concerns over the potential misuse of consumer financial information.
+## Gramm-Leach-Bliley Act 
 
-General Description:
-i. GLBA requires financial institutions to safeguard customers' non-public personal information (NPI) and disclose their information-sharing practices.
+### History and Background:
 
-Who Must Comply:
-i. Financial institutions such as banks, securities firms, insurance companies, and credit unions must comply with GLBA.
+_*i.*_ Enacted in 1999
+_*ii.*_ Aimed to modernize financial services regulations and enhance consumer privacy protections
+_*iii.*_ It responded to concerns over the potential misuse of consumer financial information
 
-Controls/Requirements:
-i. GLBA mandates the development and implementation of comprehensive information security programs, including risk assessments, security policies, and employee training.
+### General Description:
 
-Enforcement and Penalties:
-i. GLBA enforcement is carried out by various federal agencies, including the Federal Trade Commission (FTC) and the Securities and Exchange Commission (SEC). Non-compliance can result in fines and regulatory actions.
+_*i.*_ Requires financial institutions to safeguard customers' non-public personal information 
+_*ii.*_ (NPI) and disclose their information-sharing practices
 
-Compliance Difficulty:
-i. Compliance with GLBA can be challenging due to the diverse nature of financial services and the need to navigate complex regulatory requirements. Financial institutions must invest in robust security measures and compliance initiatives to protect customer data.
+### Who Must Comply:
 
-Benefits/Value:
-i. GLBA enhances consumer confidence by requiring financial institutions to implement safeguards against identity theft and fraud. It promotes transparency and accountability in information-sharing practices, fostering trust between financial institutions and their customers.
+_**i.**_ Financial Institutions 
+_**ii.**_ Banks
+_**iii.**_ Securities Firms
+_**iv.**_ Insurance Companies
+_**v.**_ Credit Unions
 
-Drawbacks/Challenges:
-i. Some critics argue that GLBA's regulatory burden can be onerous for smaller financial institutions, potentially leading to increased compliance costs and administrative overhead.
+### Controls/Requirements:
 
-SOX:
+_**i.**_ Mandates the development and implementation of comprehensive information security programs
+_**ii.**_ Risk assessments, security policies, and employee training
 
-History and Background:
-i. Enacted in 2002, SOX emerged in response to accounting scandals such as Enron and WorldCom, which eroded investor confidence and highlighted deficiencies in corporate governance and financial reporting practices.
+### Enforcement and Penalties:
 
-General Description:
-i. SOX aims to improve the accuracy and reliability of corporate disclosures and strengthen corporate governance standards. It requires public companies to establish internal controls and procedures for financial reporting.
+_**i.**_ Carried out by various federal agencies
+_**ii.**_ Federal Trade Commission (FTC) and the 
+_**iii.**_ Securities and Exchange Commission (SEC)
 
-Who Must Comply:
-i. SOX applies to all publicly traded companies listed on U.S. stock exchanges, as well as their auditors, officers, and directors.
 
-Controls/Requirements:
-i. SOX mandates the establishment of internal controls over financial reporting, including controls related to financial data accuracy, disclosure controls, and procedures for evaluating internal controls' effectiveness.
+### Compliance Difficulty:
 
-Enforcement and Penalties:
-i. SOX enforcement is carried out by the U.S. Securities and Exchange Commission (SEC) and other regulatory agencies. Non-compliance can result in civil penalties, fines, and criminal charges.
+_**i.**_ Can be challenging due to the diverse nature of financial services and the need to navigate complex regulatory requirements
+_**ii.**_ Financial institutions must invest in robust security measures and compliance initiatives to protect customer data
 
-Compliance Difficulty:
-i. Compliance with SOX can be challenging due to its extensive requirements and the need for ongoing monitoring and documentation of internal controls. Public companies must invest in robust compliance programs and internal audit functions to ensure compliance.
+### Benefits/Value:
 
-Benefits/Value:
-i. SOX enhances investor confidence by promoting transparency and accountability in financial reporting practices. It helps prevent corporate fraud and mismanagement, thereby protecting investors and stakeholders' interests.
+_**i.**_ Enhances consumer confidence by requiring financial institutions to implement safeguards against identity theft and fraud
+_**ii.**_ Promotes transparency and accountability in information-sharing practices
+_**iii.**_ Fosters trust between financial institutions and their customers
 
-Drawbacks/Challenges:
-i. Critics argue that SOX's compliance costs can be burdensome for small and mid-sized public companies, potentially limiting their ability to compete and innovate. Some also raise concerns about the administrative overhead associated with SOX compliance and its potential impact on business operations.
+### Drawbacks/Challenges:
+
+_**i.**_ Critics argue that GLBA's regulatory burden can be onerous for smaller financial institutions
+_**ii.**_ Increased compliance costs and administrative overhead
+
+## Sarbanes-Oxley Compliance
+
+### History and Background:
+
+i. Enacted in 2002 
+ii. Emerged in response to accounting scandals such as Enron and WorldCom
+iii. Eroded investor confidence and highlighted deficiencies in corporate governance 
+
+### General Description:
+
+_**i.**_ Improve the accuracy and reliability of corporate disclosures 
+_**ii.**_ It requires public companies to establish internal controls and procedures for financial reporting.
+
+### Who Must Comply:
+
+_**i.**_ Applies to all publicly traded companies listed on U.S. stock exchanges, as well as their auditors, officers, and directors.
+
+### Controls/Requirements:
+
+_**i.**_ Mandates the establishment of internal controls over financial reporting 
+_**ii.**_ Includes controls related to financial data accuracy, disclosure controls, and procedures for evaluating internal controls' effectiveness.
+
+### Enforcement and Penalties:
+
+_**i.**_ Enforcement is carried out by the U.S. Securities and Exchange Commission (SEC) and other regulatory agencies.
+_**ii.**_ Non-compliance can result in civil penalties, fines, and criminal charges.
+
+### Compliance Difficulty:
+
+_**i.**_ Challenging due to its extensive requirements and the need for ongoing monitoring and documentation of internal controls.
+_**ii.**_ Public companies must invest in robust compliance programs and internal audit functions to ensure compliance.
+
+### Benefits/Value:
+
+_**i.**_ Enhances investor confidence by promoting transparency and accountability in financial reporting practices. 
+_**ii.**_ Helps prevent corporate fraud and mismanagement
+
+### Drawbacks/Challenges:
+
+_**i.**_ Compliance costs can be burdensome for small and mid-sized public companies, potentially limiting their ability to compete and innovate. 
