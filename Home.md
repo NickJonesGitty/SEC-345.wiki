@@ -5,3 +5,5 @@
 [GLBA & SOX - Not so Technical Journal](https://github.com/NickJonesGitty/SEC-345/wiki/GLBA-&-SOX)
 
 [HIPPA - Not so Technical Journal](https://github.com/NickJonesGitty/SEC-345/wiki/HIPPA-Outline)
+
+[PCI - DSS](https://github.com/NickJonesGitty/SEC-345/wiki/PCI%E2%80%90DSS)
