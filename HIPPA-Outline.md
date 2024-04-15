@@ -1,31 +1,54 @@
-History and Background: 
+## Health Insurance Portability and Accountability Act
 
-Enacted in 1996, HIPAA emerged to address concerns over the security and privacy of healthcare data, especially as technology increasingly digitized medical records. It aimed to streamline healthcare processes, protect patient privacy, and ensure the security of sensitive health information. The responsibility for implementing HIPAA falls under the U.S. Department of Health and Human Services (HHS).
+### History and Background: 
 
-General Description: 
+_**i.**_ Enacted in 1996
+ 
+_**ii.**_ Address concerns over the security and privacy of healthcare data
 
-HIPAA consists of Privacy, Security, and Breach Notification Rules. It mandates safeguards to protect the confidentiality, integrity, and availability of protected health information (PHI).
+_**iii.**_ Streamline healthcare processes, protect patient privacy, and ensure the security of sensitive health information 
 
-Who Must Comply: 
+### General Description: 
 
-Covered entities include healthcare providers, health plans, and healthcare clearinghouses. Additionally, business associates (entities that handle PHI on behalf of covered entities) are also required to comply.
+_**i.**_ Privacy, Security, and Breach Notification Rules
 
-Controls/Requirements: 
+_**ii.**_ Safeguards to protect the confidentiality, integrity, and availability of protected health information (PHI)
 
-Requirements include conducting risk assessments, implementing administrative, physical, and technical safeguards, providing workforce training, and maintaining policies and procedures.
+### Who Must Comply: 
 
-Enforcement and Penalties: 
+_**i.**_ Healthcare providers, health plans, and healthcare clearinghouses
+ 
+_**ii.**_ Business associates (entities that handle PHI on behalf of covered entities) are also required to comply
 
-Enforcement is carried out by the HHS Office for Civil Rights (OCR). Penalties for non-compliance can range from fines to criminal charges, depending on the severity of the violation.
+### Controls/Requirements: 
 
-Compliance Difficulty: 
+_**i.**_ Conducting risk assessments
 
-Compliance can be challenging due to the complexity of healthcare operations, the wide scope of regulations, and the constantly evolving nature of technology. Implementing robust security measures and ensuring ongoing compliance require significant resources and expertise.
+_**ii.**_ Implementing administrative, physical, and technical safeguards
+ 
+_**iii.**_ Providing workforce training, and maintaining policies and procedures
 
-Benefits/Value: 
+### Enforcement and Penalties: 
 
-HIPAA enhances patient trust by safeguarding their sensitive health information, promotes interoperability in healthcare systems, and helps mitigate the risk of data breaches and identity theft.
+_**i.**_ Enforcement is carried out by the HHS Office for Civil Rights (OCR)
 
-Drawbacks/Challenges: 
+_**ii.**_ Penalties for non-compliance can range from fines to criminal charges, depending on the severity of the violation
 
-Some critics argue that HIPAA's strict requirements can sometimes hinder innovation and information sharing in healthcare. Compliance costs can also be burdensome for smaller healthcare providers.
+### Compliance Difficulty: 
+
+_**i.**_ Challenging due to the complexity of healthcare operations, the wide scope of regulations, and the constantly evolving nature of technology 
+
+_**ii.**_ Ongoing compliance requires significant resources and expertise
+
+### Benefits/Value: 
+
+_**i.**_ HIPAA enhances patient trust by safeguarding their sensitive health information
+ 
+_**ii.**_ Promotes interoperability in healthcare systems
+
+_**iii.**_ Helps mitigate the risk of data breaches and identity theft
+
+### Drawbacks/Challenges: 
+
+_**i.**_ HIPAA's strict requirements can sometimes hinder innovation and information sharing in healthcare. 
+_**ii.**_ Compliance costs can also be burdensome for smaller healthcare providers.
