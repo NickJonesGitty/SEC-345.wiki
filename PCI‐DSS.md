@@ -1,34 +1,52 @@
-History and Background: 
+## Payment Card Industry Compliance 
 
-Developed in 2004 by major credit card companies, PCI DSS emerged in response to increasing credit card fraud and data breaches. It aims to enhance payment card data security and protect sensitive cardholder information.
+### History and Background: 
 
-General Description: 
+_**i.**_ Developed in 2004 by major credit card companies
+ 
+_**ii.**_ Emerged in response to increasing credit card fraud and data breaches
 
-PCI DSS establishes security standards for organizations that process, store, or transmit payment card data. It encompasses requirements for network security, access control, data encryption, and regular security testing.
+_**iii.**_ Aims to enhance payment card data security and protect sensitive cardholder information
 
-Who Must Comply: 
+### General Description: 
 
-PCI DSS applies to merchants, service providers, and other entities involved in payment card transactions, regardless of their size or transaction volume.
+_**i.**_ PCI DSS establishes security standards for organizations that process, store, or transmit payment card data
+ 
+_**ii.**_ Encompasses requirements for network security, access control, data encryption, and regular security testing
 
-Controls/Requirements: 
+### Who Must Comply: 
 
-PCI DSS outlines twelve requirements organized into six control objectives, including maintaining a secure network, protecting cardholder data, implementing strong access control measures, regularly monitoring and testing networks, and maintaining an information security policy.
+_**i.**_ This applies to merchants, service providers
 
-Enforcement and Penalties: 
+_**ii.**_ other entities involved in payment card transactions, regardless of their size or transaction volume
 
-Enforcement of PCI DSS compliance primarily falls on payment card brands and their respective compliance programs. Non-compliance can result in fines, increased transaction fees, loss of payment card processing privileges, and reputational damage.
+### Controls/Requirements: 
 
-Compliance Difficulty: 
+_**i.**_ PCI DSS outlines twelve requirements organized into six control objectives
 
-Compliance with PCI DSS can be challenging due to its technical complexity, stringent requirements, and the evolving nature of payment card security threats. Organizations must invest in robust security measures, regular assessments, and compliance validation processes.
+_**ii.**_ maintaining a secure network, protecting cardholder data, implementing strong access control measures
 
-Benefits/Value: 
+_**iii.**_ maintaining an information security policy
 
-PCI DSS helps protect payment card data from unauthorized access and fraud, reducing the risk of data breaches and financial losses for both businesses and consumers. It enhances consumer trust in payment card transactions and promotes a secure and reliable payment ecosystem.
+### Enforcement and Penalties: 
 
-Drawbacks/Challenges: 
+_**i.**_ Enforcement of PCI DSS compliance primarily falls on payment card brands and their respective compliance programs
 
-Some organizations may find PCI DSS compliance burdensome and costly, particularly smaller merchants and service providers with limited resources. Compliance requirements may also lag behind emerging security threats, requiring ongoing adaptation and investment in security measures.
+_**ii.**_ Non-compliance can result in fines, increased transaction fees, loss of payment card processing privileges, and reputational damage
+
+### Compliance Difficulty: 
+
+_**i.**_ Challenging due to its technical complexity, stringent requirements, and the evolving nature of payment card security threats 
+
+### Benefits/Value: 
+
+_**i.**_ PCI DSS helps protect payment card data from unauthorized access and fraud
+
+_**ii.**_ Enhances consumer trust in payment card transactions and promotes a secure and reliable payment ecosystem
+
+### Drawbacks/Challenges: 
+
+_**i.**_ Compliance can be burdensome and costly to particularly smaller merchants and service providers with limited resources
 
 
 
