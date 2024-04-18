@@ -8,3 +8,7 @@
 
 [PCI - DSS - Not so Technical Journal](https://github.com/NickJonesGitty/SEC-345/wiki/PCI%E2%80%90DSS)
 
+[Types of Bias](https://github.com/NickJonesGitty/SEC-345/wiki/Types-of-Bias)
+
+
+
