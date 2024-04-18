@@ -1,4 +1,4 @@
-## Security Regulations - Information Assurance
+## Security Regulations 
 
 [GDPR Security Regulation - Not so Technical Journal](https://github.com/NickJonesGitty/SEC-345/wiki/GDPR)
 
